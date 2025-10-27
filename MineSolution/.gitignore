@@ -1,0 +1,62 @@
+## Build results
+bin/
+obj/
+
+## User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.userprefs
+
+## Visual Studio Code
+.vscode/
+.vs/
+.idea/
+
+## Logs
+*.log
+
+## ASP.NET temp files
+project.lock.json
+artifacts/
+
+## Backup and crash dumps
+*.bak
+*.swp
+*.tmp
+*.temp
+*.pidb
+*.svclog
+
+## Packages
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+!packages/repositories.config
+
+## Environment and config files
+.env
+appsettings.Development.json
+secrets.json
+
+## Docker
+**/docker-compose.override.yml
+**/docker-compose.vs.debug.yml
+**/docker-compose.vs.release.yml
+
+## System files
+.DS_Store
+Thumbs.db
+
+## SQLite / LocalDB / Others
+*.db
+*.mdf
+*.ldf
+
+## Publish folders
+wwwroot/
+node_modules/
+dist/
+publish/
